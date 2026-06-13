@@ -1,0 +1,6 @@
+{
+  "name": "Critical Rendering Path Explainer",
+  "description": "An interactive, visually rich presentation detailing the 8 key steps of the Critical Rendering Path in web browsers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
